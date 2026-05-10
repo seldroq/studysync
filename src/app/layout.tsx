@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Newsreader } from "next/font/google";
 import "./globals.css";
+import "katex/dist/katex.min.css";
 
 const geist = Geist({
   variable: "--font-geist",
@@ -20,9 +21,9 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: "StudySync — Your Learning Companion",
+  title: "Engineering Mechanics — Viva Prep",
   description:
-    "Auto-sync your Google Drive study materials, organize with smart tracking, and learn with AI-powered study tools.",
+    "Interactive walkthroughs of the seven ME-107 lab experiments — step-wise diagrams, watch-outs, mnemonics, and viva Q&A.",
 };
 
 export default function RootLayout({
